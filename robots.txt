@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://arthifanchik.github.io/chinese-official-jiuyou-com/sitemap.xml
